@@ -1,2 +1,7 @@
 # ccna-200-301-journey
-Step-by-step CCNA (200-301) study notes and Packet Tracer labs, one chapter at a time.
+
+Learning CCNA (200-301) one chapter at a time.
+
+## Chapters
+
+- [x] Chapter 01: Cisco IOS Modes ([`notes/01-cisco-ios-modes.md`](notes/01-cisco-ios-modes.md))
